@@ -1,13 +1,23 @@
 {
-  "name": "kassit-site-test",
+  "name": "kassit-site",
   "main": "worker.js",
   "compatibility_date": "2026-09-01",
-  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
-  "vars": { "ENVIRONMENT": "staging" },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
   "d1_databases": [
-    { "binding": "DB", "database_name": "kassit-staging-db", "database_id": "b60dcba6-9cad-4bd7-8363-6e1d9df6acde" }
+    {
+      "binding": "DB",
+      "database_name": "kassit-db",
+      "database_id": "1fbd9f44-6630-4d0e-8999-c657cdc57050"
+    }
   ],
   "kv_namespaces": [
-    { "binding": "FILES", "id": "e5a903906edc4ca8bf288b4099880dbb" }
+    {
+      "binding": "FILES",
+      "id": "ce68474dc6db4878890060a938f168be"
+    }
   ]
 }
